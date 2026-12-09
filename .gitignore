@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+libros/
+vectores/
+similitud/
+.streamlit/
